@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FÁBRICA CARDY - Soporte</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-100">
+    <!-- Sidebar -->
+    <div class="fixed inset-y-0 left-0 w-64 bg-cardy-pink text-cardy-gray transform transition-transform duration-300 ease-in-out z-30">
+        <div class="logo-container">
+            <div class="flex flex-col items-center">
+                <img src="assets/logo-cardy.svg" alt="Cardy - Design of Jesús" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                <div class="logo-text" style="display:none;">
+                    <div class="text-xs">CARDY</div>
+                    <div class="text-xs">DESIGN OF JESÚS</div>
+                </div>
+                <div class="logo-text mt-2">FÁBRICA CARDY</div>
+            </div>
+        </div>
+        
+        <nav class="mt-4">
+            <ul class="space-y-1">
+                <li>
+                    <a href="index.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item">
+                        <i class="fas fa-bars mr-3"></i>
+                        Menú
+                    </a>
+                </li>
+                <li>
+                    <a href="clientes.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item">
+                        <i class="fas fa-users mr-3"></i>
+                        Clientes
+                    </a>
+                </li>
+                <li>
+                    <a href="proveedores.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item">
+                        <i class="fas fa-truck mr-3"></i>
+                        Proveedores
+                    </a>
+                </li>
+                <li>
+                    <a href="inventario.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item">
+                        <i class="fas fa-boxes mr-3"></i>
+                        Inventario
+                    </a>
+                </li>
+                <li>
+                    <a href="productos.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item">
+                        <i class="fas fa-tag mr-3"></i>
+                        Producto
+                    </a>
+                </li>
+                <li>
+                    <a href="pedidos.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item">
+                        <i class="fas fa-shopping-bag mr-3"></i>
+                        Pedidos
+                    </a>
+                </li>
+                <li class="mt-8 pt-4 border-t border-white border-opacity-20">
+                    <a href="soporte.html" class="flex items-center px-6 py-3 text-cardy-gray hover:bg-white hover:bg-opacity-20 transition-colors menu-item active">
+                        <i class="fas fa-cog mr-3"></i>
+                        Soporte
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="ml-64">
+        <!-- Top Bar -->
+        <header class="bg-white shadow-sm border-b border-gray-200">
+            <div class="flex items-center justify-between px-6 py-4">
+                <div class="flex items-center space-x-4">
+                    <span class="text-gray-600">Lunes, 16 de febrero de 2026</span>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <input type="text" placeholder="Buscar..." class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-cardy-mint focus:border-cardy-mint">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                    <div class="w-8 h-8 bg-cardy-mint rounded-full flex items-center justify-center">
+                        <i class="fas fa-user text-white"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content Area -->
+        <main class="p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-gray-800">Soporte</h2>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <div class="max-w-2xl mx-auto">
+                    <div class="text-center mb-8">
+                        <i class="fas fa-headset text-6xl text-teal-500 mb-4"></i>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Centro de Ayuda - FÁBRICA CARDY</h3>
+                        <p class="text-gray-600">¿Necesitas ayuda con el sistema? Estamos aquí para apoyarte.</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-gray-800 mb-2">
+                                <i class="fas fa-question-circle text-blue-500 mr-2"></i>
+                                Preguntas Frecuentes
+                            </h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• ¿Cómo agregar un nuevo cliente?</li>
+                                <li>• ¿Cómo gestionar el inventario?</li>
+                                <li>• ¿Cómo crear un pedido?</li>
+                                <li>• ¿Cómo editar información?</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-gray-800 mb-2">
+                                <i class="fas fa-tools text-green-500 mr-2"></i>
+                                Funcionalidades
+                            </h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Gestión de clientes</li>
+                                <li>• Control de proveedores</li>
+                                <li>• Catálogo de productos</li>
+                                <li>• Seguimiento de pedidos</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-teal-50 border border-teal-200 rounded-lg p-6">
+                        <h4 class="font-semibold text-teal-800 mb-4">
+                            <i class="fas fa-envelope text-teal-600 mr-2"></i>
+                            Formulario de Contacto Interno
+                        </h4>
+                        <form id="form-soporte">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                                <div>
+                                    <label class="form-label">Nombre</label>
+                                    <input type="text" id="soporte-nombre" class="form-input" required>
+                                </div>
+                                <div>
+                                    <label class="form-label">Área</label>
+                                    <select id="soporte-area" class="form-input" required>
+                                        <option value="">Seleccionar área</option>
+                                        <option value="ventas">Ventas</option>
+                                        <option value="inventario">Inventario</option>
+                                        <option value="produccion">Producción</option>
+                                        <option value="administracion">Administración</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label">Tipo de Consulta</label>
+                                <select id="soporte-tipo" class="form-input" required>
+                                    <option value="">Seleccionar tipo</option>
+                                    <option value="problema">Problema técnico</option>
+                                    <option value="consulta">Consulta general</option>
+                                    <option value="sugerencia">Sugerencia</option>
+                                    <option value="capacitacion">Solicitud de capacitación</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label">Descripción</label>
+                                <textarea id="soporte-descripcion" class="form-input" rows="4" placeholder="Describe tu consulta o problema..." required></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-cardy-mint hover:bg-cardy-mint-dark text-white py-2 px-4 rounded-lg transition-colors">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Enviar Consulta
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="mt-6 text-center text-sm text-gray-500">
+                        <p>Sistema FÁBRICA CARDY v1.0 - Soporte Técnico Interno</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
